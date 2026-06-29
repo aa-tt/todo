@@ -1,0 +1,1 @@
+import{t as e}from"./virtual_mf-exposes___mfe_internal__todo__remoteEntry_js-DeePZNpP.js";export{e as default};
